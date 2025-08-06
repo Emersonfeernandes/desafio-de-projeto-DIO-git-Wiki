@@ -8,7 +8,7 @@ import {Title, Content} from './components/Content'
 
 function App() {
   const [repos, setRepos] = useState([]);
-  const [use, setUse] = useState([]);
+  const [use, setUse] = useState("");
   const [username, setUsername] = useState("");
 
   const fetchRepos = async () => {
@@ -56,9 +56,9 @@ function App() {
         <Button onClick={fetchRepos}>Buscar</Button>
       </SearchSection>
       <Content>
-        <img src={use.avatar_url}/>
+        <img src={use.avatar_url} alt="Foto do Perfil"/>
         <div>
-          <a target="_blank" href={use.html_url}><h5>{returnNameLogin(use.login)}</h5></a>
+          <a target="_blank" rel="noreferrer" href={use.html_url}><h5>{returnNameLogin(use.login)}</h5></a>
           <p>{use.bio}</p>
           <p>{returnRepositoriesPublic(use.public_repos)}</p>
         </div>
@@ -67,7 +67,7 @@ function App() {
         {repos.map((repo) => (
           <li key={repo.id}>
             <div>
-            <a target="_blank" href={repo.html_url}><h3>{repo.name}</h3></a>
+            <a target="_blank" rel="noreferrer" href={repo.html_url}><h3>{repo.name}</h3></a>
             <hr />
             <p>{repo.description}</p>
             </div>          
