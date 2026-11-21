@@ -1,8 +1,15 @@
 import styled from "styled-components";
 
 export const Title = styled.h1`
+  text-align: left;
+  color: #F8F8FF;
+  margin: 0;
+`;
+
+export const Parag = styled.h6`
   text-align: center;
   color: #F8F8FF;
+  margin: 0;
 `;
 
 export const Content = styled.div`

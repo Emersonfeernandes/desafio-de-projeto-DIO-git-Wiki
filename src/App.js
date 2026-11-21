@@ -12,6 +12,7 @@ function App() {
   const [username, setUsername] = useState("");
 
   const fetchRepos = async () => {
+    if (username === "") return;
     try {
       const response = await fetch(
         `https://api.github.com/users/${username}/repos`
@@ -44,8 +45,25 @@ function App() {
 
   return (
     <Container>
-      <img id="logo" src={gitLogo} width={72} height={72} alt="github logo"/>
-      <Title>GitHub Wiki</Title>
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          gap: "20px",
+          padding: "30px"
+        }}
+      >
+        <img
+          src={gitLogo}
+          width={64}
+          height={64}
+          alt="GitHub logo"
+          style={{ display: "block" }}
+        />
+
+        <Title>Wiki do GitHub</Title>
+      </div>
       <SearchSection>
         <Input
           type="text"
@@ -56,7 +74,8 @@ function App() {
         <Button onClick={fetchRepos}>Buscar</Button>
       </SearchSection>
       <Content>
-        <img src={use.avatar_url} alt="Foto do Perfil"/>
+        {use.avatar_url ? 
+        <img src={use.avatar_url} alt="Foto do Perfil"/> : null}
         <div>
           <a target="_blank" rel="noreferrer" href={use.html_url}><h5>{returnNameLogin(use.login)}</h5></a>
           <p>{use.bio}</p>
