@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/desafio-de-projeto-DIO-git-Wiki/static/css/main.7523d34f.css",
+    "main.js": "/desafio-de-projeto-DIO-git-Wiki/static/js/main.21e15ef5.js",
+    "static/media/github.png": "/desafio-de-projeto-DIO-git-Wiki/static/media/github.4d74fd76ac168df7723c.png",
+    "index.html": "/desafio-de-projeto-DIO-git-Wiki/index.html",
+    "main.7523d34f.css.map": "/desafio-de-projeto-DIO-git-Wiki/static/css/main.7523d34f.css.map",
+    "main.21e15ef5.js.map": "/desafio-de-projeto-DIO-git-Wiki/static/js/main.21e15ef5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7523d34f.css",
+    "static/js/main.21e15ef5.js"
+  ]
+}
